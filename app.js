@@ -88,8 +88,8 @@
       return (
         '<article class="armada-card-pro">' +
           '<div class="armada-media">' +
-            '<img src="' + item.img + '" alt="' + item.nama + '" class="w-full h-full object-cover" onerror="this.onerror=null;this.src=\'' + item.fallbackImg + '\';">' +
-            '<span class="absolute top-3 left-3 text-[11px] font-extrabold px-2.5 py-1 rounded-full bg-slate-950/85 text-amber-400">' + item.badge + '</span>' +
+            '<img src="' + item.img + '" alt="' + item.nama + '" class="absolute inset-0 w-full h-full object-cover" onerror="this.onerror=null;this.src=\'' + item.fallbackImg + '\';">' +
+            '<span class="relative z-10 inline-block mt-3 ml-3 text-[11px] font-extrabold px-3 py-1 rounded-full bg-[#0F172A] text-[#FBBF24] border border-white/25 shadow">' + item.badge + '</span>' +
           '</div>' +
           '<div class="p-4 flex-1 flex flex-col justify-between gap-4">' +
             '<div>' +
@@ -110,7 +110,7 @@
               '<a href="' + WA_BASE + '?text=' + waText + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-[13px] py-2.5 px-3 min-h-[44px]">' +
                 '<i class="fa-brands fa-whatsapp"></i> Booking WA' +
               '</a>' +
-              '<button type="button" data-armada="' + item.nama + '" class="js-pilih-card inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-[13px] py-2.5 px-3 min-h-[44px]">' +
+              '<button type="button" data-armada="' + item.nama + '" class="js-pilih-card inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#F59E0B] hover:bg-[#D97706] text-[#0F172A] font-extrabold text-[13px] py-2.5 px-3 min-h-[44px]">' +
                 'Pilih di Form' +
               '</button>' +
             '</div>' +
