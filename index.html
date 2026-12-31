@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F172A" />
+
+  <title>Putra Bungsu Trans — Travel Reguler Pekalongan ⇄ Jakarta Door-to-Door</title>
+  <meta name="description" content="Travel reguler Pekalongan ⇄ Jakarta door-to-door. Armada nyaman (Avanza, Calya, Luxio, Veloz, Hiace), ready setiap hari, bisa kirim paket. Booking cepat langsung via WhatsApp." />
+  <meta name="keywords" content="travel pekalongan jakarta, travel jakarta pekalongan, putra bungsu trans, travel door to door, carter hiace, drop off, kirim paket pekalongan" />
+  <meta name="author" content="Putra Bungsu Trans" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://putrabungsu-trans.vercel.app/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Putra Bungsu Trans" />
+  <meta property="og:title" content="Travel Reguler Pekalongan ⇄ Jakarta — Putra Bungsu Trans" />
+  <meta property="og:description" content="Armada nyaman, siap jalan setiap hari, jemput antar alamat. Booking cepat langsung via WhatsApp." />
+  <meta property="og:url" content="https://putrabungsu-trans.vercel.app/" />
+  <meta property="og:image" content="https://putrabungsu-trans.vercel.app/assets/images/og-cover.jpg" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Travel Reguler Pekalongan ⇄ Jakarta — Putra Bungsu Trans" />
+  <meta name="twitter:description" content="Armada nyaman, siap jalan setiap hari, jemput antar alamat. Booking cepat langsung via WhatsApp." />
+  <meta name="twitter:image" content="https://putrabungsu-trans.vercel.app/assets/images/og-cover.jpg" />
+
+  <!-- Favicon (SVG inline, tanpa file tambahan) -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+
+  <!-- Tailwind CSS (CDN, zero-config) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0F172A',
+            navy2: '#1E3A8A',
+            navy3: '#152046',
+            gold: '#F59E0B',
+            gold2: '#D97706',
+            amber: '#F59E0B',
+            amberHover: '#D97706',
+            softbg: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 4px 24px -6px rgba(15,23,42,.12)',
+            cta: '0 8px 20px -6px rgba(245,158,11,.55)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- FontAwesome (CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet lokal -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-softbg text-navy font-sans antialiased pb-20 lg:pb-0">
+
+  <!-- ============ SKIP LINK (aksesibilitas) ============ -->
+  <a href="#booking" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:bg-navy focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Langsung ke form booking</a>
+
+  <!-- ============ 1. HEADER STICKY ============ -->
+  <header id="header" class="sticky top-0 z-40 bg-navy/95 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+
+      <a href="#home" class="flex items-center gap-2.5 min-w-0" aria-label="Putra Bungsu Trans - Beranda">
+        <span class="shrink-0 w-10 h-10 rounded-xl bg-gradient-to-br from-gold to-gold2 grid place-items-center text-navy font-extrabold text-sm shadow-cta">PB</span>
+        <span class="min-w-0 leading-tight">
+          <span class="block text-[15px] font-extrabold text-white truncate">Putra Bungsu Trans</span>
+          <span class="block text-[11px] font-semibold text-gold tracking-wide">Pekalongan ⇄ Jakarta</span>
+        </span>
+      </a>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <span class="hidden md:inline-flex items-center gap-1.5 text-[12px] font-semibold text-white/80 bg-white/10 px-3 py-1.5 rounded-full">
+          <i class="fa-solid fa-route text-gold"></i> Door-to-Door
+        </span>
+        <a href="https://wa.me/6285293598919" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5b] text-white font-bold text-sm px-3.5 py-2.5 rounded-xl min-h-[44px] transition active:scale-95">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span class="hidden sm:inline">Chat WA</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 2. HERO SECTION ============ -->
+    <section id="home" class="hero-bg text-white">
+      <div class="max-w-6xl mx-auto px-4 pt-10 pb-12 sm:pt-14 sm:pb-16">
+        <div class="max-w-2xl">
+
+          <span class="inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-wide text-gold bg-gold/10 border border-gold/30 px-3 py-1.5 rounded-full">
+            <i class="fa-solid fa-car-side"></i> Travel Reguler &amp; Carter
+          </span>
+
+          <h1 class="mt-4 text-[28px] leading-[1.15] sm:text-4xl lg:text-5xl font-extrabold">
+            Travel Reguler Pekalongan ⇄ Jakarta,
+            <span class="text-gold">Jemput Antar Alamat.</span>
+          </h1>
+
+          <p class="mt-4 text-[15px] sm:text-lg text-white/80 leading-relaxed">
+            Armada nyaman, siap jalan setiap hari, booking cepat langsung via WhatsApp.
+          </p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="#booking" class="inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold2 text-navy font-extrabold text-[15px] px-6 py-3.5 rounded-xl min-h-[48px] shadow-cta transition active:scale-95">
+              <i class="fa-solid fa-calendar-check"></i> Pesan Sekarang
+            </a>
+            <a href="https://wa.me/6285293598919" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-[15px] px-6 py-3.5 rounded-xl min-h-[48px] transition active:scale-95">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Chat WhatsApp
+            </a>
+          </div>
+
+          <!-- Trust row -->
+          <div class="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[13px] text-white/75">
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold"></i> Ready setiap hari</span>
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold"></i> Mulai Rp 300.000</span>
+            <span class="inline-flex items-center gap-2"><i class="fa-solid fa-circle-check text-gold"></i> Bisa kirim paket</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. KEUNGGULAN (2x2 MOBILE) ============ -->
+    <section class="max-w-6xl mx-auto px-4 -mt-8 relative z-10">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <span class="w-10 h-10 rounded-xl bg-navy2/10 text-navy2 grid place-items-center text-lg mb-3"><i class="fa-solid fa-door-open"></i></span>
+          <h3 class="text-[14px] font-bold leading-snug">Door-to-Door Service</h3>
+          <p class="text-[12px] text-slate-500 mt-1 leading-snug">Jemput &amp; antar sampai alamat tujuan.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <span class="w-10 h-10 rounded-xl bg-navy2/10 text-navy2 grid place-items-center text-lg mb-3"><i class="fa-solid fa-calendar-day"></i></span>
+          <h3 class="text-[14px] font-bold leading-snug">Armada Ready Setiap Hari</h3>
+          <p class="text-[12px] text-slate-500 mt-1 leading-snug">Jadwal fleksibel, konfirmasi via WA.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <span class="w-10 h-10 rounded-xl bg-navy2/10 text-navy2 grid place-items-center text-lg mb-3"><i class="fa-solid fa-box"></i></span>
+          <h3 class="text-[14px] font-bold leading-snug">Bisa Kirim Paket</h3>
+          <p class="text-[12px] text-slate-500 mt-1 leading-snug">Titip paket antar kota, aman &amp; praktis.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-4 shadow-card border border-slate-100">
+          <span class="w-10 h-10 rounded-xl bg-navy2/10 text-navy2 grid place-items-center text-lg mb-3"><i class="fa-solid fa-bolt"></i></span>
+          <h3 class="text-[14px] font-bold leading-snug">Respon Cepat via WA</h3>
+          <p class="text-[12px] text-slate-500 mt-1 leading-snug">Admin ramah, balas cepat &amp; jelas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. KATALOG ARMADA & HARGA ============ -->
+    <section id="armada" class="max-w-6xl mx-auto px-4 pt-12 sm:pt-16">
+      <div class="text-center max-w-xl mx-auto">
+        <span class="text-[12px] font-bold uppercase tracking-wide text-gold2">Katalog Armada</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold">Pilih Armada Sesuai Kebutuhan</h2>
+        <p class="mt-2 text-[14px] text-slate-500">Harga per penumpang untuk rute reguler Pekalongan ⇄ Jakarta.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="mt-6 flex justify-center">
+        <div id="filter-tabs" class="inline-flex bg-white border border-slate-200 rounded-full p-1 shadow-card gap-1" role="tablist" aria-label="Filter kategori armada">
+          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+          <button type="button" class="filter-tab" data-filter="reguler" role="tab" aria-selected="false">Reguler</button>
+          <button type="button" class="filter-tab" data-filter="hiace" role="tab" aria-selected="false">Hiace</button>
+        </div>
+      </div>
+
+      <!-- Grid Armada (dirender oleh app.js) -->
+      <div id="armada-grid" class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+      <!-- Empty state -->
+      <p id="armada-empty" class="hidden text-center text-slate-400 text-sm py-10">Belum ada armada pada kategori ini.</p>
+
+      <p class="mt-6 text-center text-[12px] text-slate-500 max-w-lg mx-auto leading-relaxed">
+        <i class="fa-solid fa-circle-info text-navy2"></i>
+        Tarif dapat berubah sesuai titik jemput/antar atau layanan carter. Konfirmasi harga final via WhatsApp.
+      </p>
+    </section>
+
+    <!-- ============ 5. FORM BOOKING CEPAT → WHATSAPP ============ -->
+    <section id="booking" class="mt-12 sm:mt-16 bg-navy2 text-white scroll-mt-20">
+      <div class="max-w-3xl mx-auto px-4 py-12 sm:py-16">
+
+        <div class="text-center max-w-lg mx-auto">
+          <span class="text-[12px] font-bold uppercase tracking-wide text-gold">Booking Cepat</span>
+          <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold">Isi Form, Langsung Kirim ke WA</h2>
+          <p class="mt-2 text-[14px] text-white/70">Tidak perlu daftar akun. Pesanan otomatis terformat rapi ke WhatsApp admin.</p>
+        </div>
+
+        <form id="booking-form" class="mt-8 bg-white rounded-2xl p-5 sm:p-7 shadow-card text-navy space-y-4" novalidate>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="sm:col-span-2">
+              <label for="nama" class="form-label">Nama Lengkap <span class="text-red-500">*</span></label>
+              <input type="text" id="nama" name="nama" class="form-input" placeholder="Contoh: Budi Santoso" autocomplete="name" required />
+              <p class="form-error" data-error-for="nama"></p>
+            </div>
+
+            <div>
+              <label for="rute" class="form-label">Rute <span class="text-red-500">*</span></label>
+              <select id="rute" name="rute" class="form-input" required>
+                <option value="">— Pilih rute —</option>
+                <option value="Pekalongan → Jakarta">Pekalongan → Jakarta</option>
+                <option value="Jakarta → Pekalongan">Jakarta → Pekalongan</option>
+              </select>
+              <p class="form-error" data-error-for="rute"></p>
+            </div>
+
+            <div>
+              <label for="layanan" class="form-label">Jenis Layanan <span class="text-red-500">*</span></label>
+              <select id="layanan" name="layanan" class="form-input" required>
+                <option value="">— Pilih layanan —</option>
+                <option value="Reguler">Reguler</option>
+                <option value="Carter / Drop-off">Carter / Drop-off</option>
+                <option value="Kirim Paket">Kirim Paket</option>
+              </select>
+              <p class="form-error" data-error-for="layanan"></p>
+            </div>
+
+            <div>
+              <label for="armada" class="form-label">Pilihan Armada <span class="text-red-500">*</span></label>
+              <select id="armada" name="armada" class="form-input" required>
+                <option value="">— Pilih armada —</option>
+                <option value="New Avanza">New Avanza</option>
+                <option value="Calya">Calya</option>
+                <option value="Luxio">Luxio</option>
+                <option value="Avanza Veloz">Avanza Veloz</option>
+                <option value="Toyota Hiace">Toyota Hiace</option>
+              </select>
+              <p class="form-error" data-error-for="armada"></p>
+            </div>
+
+            <div>
+              <label for="tanggal" class="form-label">Tanggal Berangkat <span class="text-red-500">*</span></label>
+              <input type="date" id="tanggal" name="tanggal" class="form-input" required />
+              <p class="form-error" data-error-for="tanggal"></p>
+            </div>
+
+            <div>
+              <label for="jumlah" class="form-label">Jumlah Penumpang / Paket <span class="text-red-500">*</span></label>
+              <input type="number" id="jumlah" name="jumlah" class="form-input" placeholder="Contoh: 2" min="1" max="30" inputmode="numeric" required />
+              <p class="form-error" data-error-for="jumlah"></p>
+            </div>
+
+            <div>
+              <label for="jemput" class="form-label">Titik Jemput <span class="text-slate-400 font-normal">(opsional)</span></label>
+              <input type="text" id="jemput" name="jemput" class="form-input" placeholder="Contoh: Wiradesa, Pekalongan" />
+            </div>
+
+            <div>
+              <label for="tujuan" class="form-label">Titik Tujuan <span class="text-slate-400 font-normal">(opsional)</span></label>
+              <input type="text" id="tujuan" name="tujuan" class="form-input" placeholder="Contoh: Cempaka Putih, Jakarta" />
+            </div>
+          </div>
+
+          <div class="pt-1">
+            <button type="submit" style="background-color:#F59E0B;color:#0F172A;" class="w-full inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-[15px] px-6 py-4 rounded-xl min-h-[52px] transition active:scale-[.98] shadow-sm">
+              <i class="fa-brands fa-whatsapp text-xl text-emerald-700"></i> Kirim Pesanan ke WhatsApp
+            </button>
+            <p class="mt-3 text-[12px] text-slate-500 text-center">
+              Konfirmasi jadwal, ketersediaan, dan tarif final via WhatsApp
+            </p>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- ============ 6. CARA PESAN (3 LANGKAH) ============ -->
+    <section class="max-w-6xl mx-auto px-4 py-12 sm:py-16">
+      <div class="text-center max-w-xl mx-auto">
+        <span class="text-[12px] font-bold uppercase tracking-wide text-gold2">Cara Pesan</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold">Cuma 3 Langkah</h2>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 shadow-card border border-slate-100 text-center">
+          <span class="mx-auto w-11 h-11 rounded-full bg-gold text-navy grid place-items-center font-extrabold text-lg">1</span>
+          <h3 class="mt-3 font-bold text-[15px]">Isi Form</h3>
+          <p class="text-[13px] text-slate-500 mt-1 leading-relaxed">Lengkapi nama, rute, armada, dan tanggal keberangkatan.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-card border border-slate-100 text-center">
+          <span class="mx-auto w-11 h-11 rounded-full bg-gold text-navy grid place-items-center font-extrabold text-lg">2</span>
+          <h3 class="mt-3 font-bold text-[15px]">Konfirmasi di WA</h3>
+          <p class="text-[13px] text-slate-500 mt-1 leading-relaxed">Admin cek jadwal, titik jemput, dan harga final.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-card border border-slate-100 text-center">
+          <span class="mx-auto w-11 h-11 rounded-full bg-gold text-navy grid place-items-center font-extrabold text-lg">3</span>
+          <h3 class="mt-3 font-bold text-[15px]">Armada Siap Jemput</h3>
+          <p class="text-[13px] text-slate-500 mt-1 leading-relaxed">Sesuai kesepakatan, armada datang menjemput ke alamat.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. FAQ ACCORDION ============ -->
+    <section id="faq" class="max-w-3xl mx-auto px-4 pb-12 sm:pb-16">
+      <div class="text-center max-w-xl mx-auto">
+        <span class="text-[12px] font-bold uppercase tracking-wide text-gold2">FAQ</span>
+        <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold">Pertanyaan Umum</h2>
+      </div>
+
+      <div id="faq-list" class="mt-6 space-y-3">
+        <!-- Item 1 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Apakah benar door-to-door?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">
+            Ya. Kami melayani penjemputan dan pengantaran sampai alamat. Titik jemput detail dikonfirmasi via WhatsApp agar armada datang ke lokasi yang tepat.
+          </div></div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Bagaimana cara bayar / apakah ada DP?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">
+            Ketentuan pembayaran dan DP dikonfirmasi langsung oleh admin melalui WhatsApp. Silakan tanyakan detailnya saat konfirmasi pesanan, tidak ada biaya tersembunyi.
+          </div></div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Boleh bawa bagasi?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">
+            Boleh. Bagasi dibawa sesuai kapasitas armada. Untuk batas jumlah atau ukuran bagasi, konfirmasi dulu via WhatsApp agar tetap nyaman selama perjalanan.
+          </div></div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="faq-item bg-white rounded-2xl border border-slate-200 shadow-card overflow-hidden">
+          <button type="button" class="faq-question" aria-expanded="false">
+            <span>Bisa kirim paket?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">
+            Bisa. Layanan Kirim Paket tersedia. Silakan infokan jenis, ukuran, dan alamat tujuan paket via WhatsApp untuk memastikan bisa diangkut.
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ 8. FOOTER ============ -->
+  <footer class="bg-navy text-white/80">
+    <div class="max-w-6xl mx-auto px-4 py-10">
+      <div class="flex flex-col sm:flex-row gap-8 sm:justify-between">
+
+        <div class="max-w-sm">
+          <div class="flex items-center gap-2.5">
+            <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-gold to-gold2 grid place-items-center text-navy font-extrabold text-sm">PB</span>
+            <span class="text-white font-extrabold text-[15px]">Putra Bungsu Trans</span>
+          </div>
+          <p class="mt-3 text-[13px] leading-relaxed">
+            Travel reguler Pekalongan ⇄ Jakarta (door-to-door), carter/drop-off, dan kirim paket. Armada ready setiap hari.
+          </p>
+          <p class="mt-3 text-[13px] inline-flex items-center gap-2">
+            <i class="fa-solid fa-location-dot text-gold"></i> Pekalongan, Jawa Tengah
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-bold text-[14px] mb-3">Hubungi Kami</h4>
+          <div class="flex flex-col gap-2.5 text-[13px]">
+            <a href="https://wa.me/6285293598919" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-white">
+              <i class="fa-brands fa-whatsapp text-[#25D366] text-lg"></i> WhatsApp: 0852-9359-8919
+            </a>
+            <a href="https://www.instagram.com/putrabungsu_trans/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-white">
+              <i class="fa-brands fa-instagram text-pink-400 text-lg"></i> @putrabungsu_trans
+            </a>
+          </div>
+
+          <a href="https://wa.me/6285293598919" target="_blank" rel="noopener noreferrer"
+             class="mt-4 inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5b] text-white font-bold text-sm px-4 py-2.5 rounded-xl min-h-[44px] transition active:scale-95">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Booking Sekarang
+          </a>
+        </div>
+
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-2 sm:items-center sm:justify-between text-[12px] text-white/50">
+        <p>&copy; <span id="year">2026</span> Putra Bungsu Trans. Semua hak dilindungi.</p>
+        <p>Preview Draft by <span class="text-gold font-semibold">HOB Digital</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ 9. FLOATING STICKY BOTTOM CTA (MOBILE) ============ -->
+  <div class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-slate-200 shadow-[0_-4px_20px_-6px_rgba(15,23,42,.15)]">
+    <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+      <div class="leading-tight">
+        <span class="block text-[11px] text-slate-500">Mulai dari</span>
+        <span class="block font-extrabold text-navy text-[16px]">Rp 300.000</span>
+      </div>
+      <a href="https://wa.me/6285293598919" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-[15px] px-5 py-3 rounded-xl min-h-[48px] transition active:scale-95 shrink-0 shadow-sm">
+        <i class="fa-brands fa-whatsapp text-xl text-emerald-700"></i> Booking WA
+      </a>
+    </div>
+  </div>
+
+  <!-- ============ BADGE DRAFT PREVIEW ============ -->
+  <div class="draft-badge" title="Versi pratinjau untuk klien">
+    <i class="fa-solid fa-pen-ruler"></i> DRAFT PREVIEW
+  </div>
+
+  <!-- ============ MODAL DETAIL ARMADA ============ -->
+  <div id="armada-modal" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="absolute inset-0 bg-navy/60 backdrop-blur-sm" data-close-modal></div>
+
+    <div class="modal-panel absolute inset-x-0 bottom-0 sm:inset-0 sm:m-auto sm:h-fit sm:max-w-md bg-white rounded-t-3xl sm:rounded-2xl shadow-xl max-h-[88vh] overflow-y-auto">
+      <div class="sticky top-0 bg-white flex items-center justify-between px-5 py-4 border-b border-slate-100">
+        <h3 id="modal-title" class="font-extrabold text-[16px] text-navy">Detail Armada</h3>
+        <button type="button" class="w-9 h-9 rounded-full grid place-items-center text-slate-500 hover:bg-slate-100 active:scale-90 transition" data-close-modal aria-label="Tutup">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-5">
+        <div id="modal-visual" class="h-32 rounded-2xl grid place-items-center text-5xl text-white/90 mb-4"></div>
+        <h4 id="modal-nama" class="text-xl font-extrabold text-navy"></h4>
+        <span id="modal-status" class="mt-1 inline-flex items-center gap-1.5 text-[12px] font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full"></span>
+
+        <p id="modal-deskripsi" class="mt-3 text-[14px] text-slate-600 leading-relaxed"></p>
+
+        <dl class="mt-4 space-y-2 text-[14px]">
+          <div class="flex justify-between gap-4 py-2 border-b border-slate-100">
+            <dt class="text-slate-500">Tarif estimasi</dt>
+            <dd id="modal-harga" class="font-bold text-navy text-right"></dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2 border-b border-slate-100">
+            <dt class="text-slate-500">Kapasitas</dt>
+            <dd id="modal-kapasitas" class="font-semibold text-navy text-right"></dd>
+          </div>
+          <div class="flex justify-between gap-4 py-2">
+            <dt class="text-slate-500">Ketersediaan</dt>
+            <dd id="modal-jadwal" class="font-semibold text-navy text-right"></dd>
+          </div>
+        </dl>
+
+        <p class="mt-4 text-[12px] text-slate-500 leading-relaxed">
+          <i class="fa-solid fa-circle-info text-navy2"></i>
+          Tarif dapat berubah sesuai titik jemput/antar atau layanan carter. Konfirmasi harga final via WhatsApp.
+        </p>
+
+        <button type="button" id="modal-pilih" class="mt-5 w-full inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold2 text-navy font-extrabold text-[15px] px-5 py-3.5 rounded-xl min-h-[48px] transition active:scale-[.98]">
+          <i class="fa-solid fa-check"></i> Pilih Armada Ini
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ SCRIPT ============ -->
+  <script src="app.js"></script>
+</body>
+</html>

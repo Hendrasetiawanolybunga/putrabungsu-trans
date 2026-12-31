@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="New Avanza Putra Bungsu Trans">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="520" cy="70" r="90" fill="#F59E0B" opacity="0.14"/>
+  <g transform="translate(140,125)" fill="none" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 95 L75 40 Q85 28 105 28 L245 28 Q268 28 282 46 L315 88 Q340 94 345 112 L345 130 L25 130 L25 108 Q25 98 40 95 Z" fill="#1E293B" stroke="#F59E0B"/>
+    <circle cx="95" cy="132" r="26" fill="#0F172A" stroke="#F59E0B"/>
+    <circle cx="275" cy="132" r="26" fill="#0F172A" stroke="#F59E0B"/>
+    <path d="M95 44 L235 44 L268 84 L75 84 Z" fill="#334155" stroke="none"/>
+  </g>
+  <text x="320" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">NEW AVANZA</text>
+  <text x="320" y="332" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#F59E0B">Putra Bungsu Trans • Pekalongan ⇄ Jakarta</text>
+</svg>

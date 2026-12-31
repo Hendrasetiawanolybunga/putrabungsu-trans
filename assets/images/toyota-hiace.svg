@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Toyota Hiace Putra Bungsu Trans">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="515" cy="80" r="90" fill="#F59E0B" opacity="0.14"/>
+  <g transform="translate(120,118)" fill="none" stroke="#F8FAFC" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 45 Q25 25 48 25 L325 25 Q350 25 362 52 L385 95 L385 135 L20 135 L20 55 Z" fill="#1E293B" stroke="#F59E0B"/>
+    <circle cx="95" cy="137" r="27" fill="#0F172A" stroke="#F59E0B"/>
+    <circle cx="315" cy="137" r="27" fill="#0F172A" stroke="#F59E0B"/>
+    <rect x="45" y="42" width="75" height="38" rx="4" fill="#334155" stroke="none"/>
+    <rect x="132" y="42" width="75" height="38" rx="4" fill="#334155" stroke="none"/>
+    <rect x="219" y="42" width="60" height="38" rx="4" fill="#334155" stroke="none"/>
+    <path d="M292 42 L338 42 L358 80 L292 80 Z" fill="#334155" stroke="none"/>
+  </g>
+  <text x="320" y="305" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">TOYOTA HIACE</text>
+  <text x="320" y="332" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#F59E0B">Carter / Rombongan • Konfirmasi via WA</text>
+</svg>
