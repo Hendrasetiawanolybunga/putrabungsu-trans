@@ -93,12 +93,75 @@ img, svg, iframe { max-width: 100%; }
 .form-input {
   width: 100%;
   font-size: 14px;
+  font-weight: 500;
   color: var(--navy);
+  background: #F8FAFC;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 14px;
+  padding: 12px 15px;
+  min-height: 48px;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+}
+.form-input::placeholder { color: #94A3B8; font-weight: 400; }
+.form-input:hover { border-color: #94A3B8; background: #fff; }
+.form-input:focus {
   background: #fff;
-  border: 1.5px solid #E2E8F0;
-  border-radius: 12px;
-  padding: 12px 14px;
-  min-height: 46px;
+  border-color: var(--navy-2);
+  box-shadow: 0 0 0 4px rgba(30, 58, 138, 0.14);
+}
+select.form-input {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F172A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.combobox-wrap { position: relative; }
+.combobox-dropdown {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 6px);
+  z-index: 40;
+  max-height: 220px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 14px;
+  box-shadow: 0 18px 36px -12px rgba(15, 23, 42, 0.28);
+  padding: 6px;
+}
+.combobox-item {
+  width: 100%;
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0F172A;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+}
+.combobox-item:hover { background: #FEF3C7; color: #0F172A; }
+
+.route-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #E2E8F0;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .form-error {
@@ -143,8 +206,8 @@ img, svg, iframe { max-width: 100%; }
 .draft-badge {
   position: fixed;
   left: 12px;
-  bottom: 84px;
-  z-index: 45;
+  bottom: 92px;
+  z-index: 30;
   display: inline-flex;
   align-items: center;
   gap: 6px;

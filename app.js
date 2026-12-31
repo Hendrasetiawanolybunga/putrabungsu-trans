@@ -15,8 +15,7 @@
       satuan: '/ penumpang',
       info: 'Pekalongan ⇄ Jakarta • Door-to-door • Bisa kirim paket',
       catatan: 'Konfirmasi jadwal & tarif final via WA',
-      img: 'assets/images/new-avanza.jpg',
-      fallbackImg: 'assets/images/new-avanza.svg'
+      img: 'assets/images/new-avanza.png'
     },
     {
       id: 'calya',
@@ -28,8 +27,7 @@
       satuan: '/ penumpang',
       info: 'Pekalongan ⇄ Jakarta • Door-to-door • Bisa kirim paket',
       catatan: 'Konfirmasi jadwal & tarif final via WA',
-      img: 'assets/images/calya.jpg',
-      fallbackImg: 'assets/images/calya.svg'
+      img: 'assets/images/calya.png'
     },
     {
       id: 'luxio',
@@ -41,8 +39,7 @@
       satuan: '/ penumpang',
       info: 'Pekalongan ⇄ Jakarta • Kabin lega • Bisa kirim paket',
       catatan: 'Konfirmasi jadwal & tarif final via WA',
-      img: 'assets/images/luxio.jpg',
-      fallbackImg: 'assets/images/luxio.svg'
+      img: 'assets/images/luxio.png'
     },
     {
       id: 'avanza-veloz',
@@ -54,8 +51,7 @@
       satuan: '/ penumpang',
       info: 'Pekalongan ⇄ Jakarta • Door-to-door • Bisa kirim paket',
       catatan: 'Konfirmasi jadwal & tarif final via WA',
-      img: 'assets/images/avanza-veloz.jpg',
-      fallbackImg: 'assets/images/avanza-veloz.svg'
+      img: 'assets/images/avanza-veloz.png'
     },
     {
       id: 'toyota-hiace',
@@ -67,8 +63,7 @@
       satuan: '/ carter',
       info: 'Pekalongan ⇄ Jakarta • Grup / rombongan • Door-to-door',
       catatan: 'Cek ketersediaan & kapasitas via WA',
-      img: 'assets/images/toyota-hiace.jpg',
-      fallbackImg: 'assets/images/toyota-hiace.svg'
+      img: 'assets/images/hiace.png'
     }
   ];
 
@@ -88,8 +83,11 @@
       return (
         '<article class="armada-card-pro">' +
           '<div class="armada-media">' +
-            '<img src="' + item.img + '" alt="' + item.nama + '" class="absolute inset-0 w-full h-full object-cover" onerror="this.onerror=null;this.src=\'' + item.fallbackImg + '\';">' +
-            '<span class="relative z-10 inline-block mt-3 ml-3 text-[11px] font-extrabold px-3 py-1 rounded-full bg-[#0F172A] text-[#FBBF24] border border-white/25 shadow">' + item.badge + '</span>' +
+            '<img src="' + item.img + '" alt="' + item.nama + '" data-img="' + item.img + '" data-nama="' + item.nama + '" class="js-lihat-foto absolute inset-0 w-full h-full object-cover cursor-pointer">' +
+            '<span class="relative z-10 inline-block mt-3 ml-3 text-[11px] font-extrabold px-3 py-1 rounded-full bg-[#0F172A] text-[#FBBF24] border border-white/25 shadow pointer-events-none">' + item.badge + '</span>' +
+            '<button type="button" data-img="' + item.img + '" data-nama="' + item.nama + '" class="js-lihat-foto absolute bottom-2.5 right-2.5 z-10 inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-1 rounded-full bg-black/70 hover:bg-black/85 text-white border border-white/20 transition">' +
+              '<i class="fa-solid fa-magnifying-glass-plus"></i> Lihat Foto' +
+            '</button>' +
           '</div>' +
           '<div class="p-4 flex-1 flex flex-col justify-between gap-4">' +
             '<div>' +
@@ -170,7 +168,8 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var nama = (document.getElementById('nama').value || '').trim();
-      var rute = document.getElementById('rute').value;
+      var kotaAsal = document.getElementById('kota-asal').value;
+      var kotaTujuan = document.getElementById('kota-tujuan').value;
       var layanan = document.getElementById('layanan').value;
       var armada = document.getElementById('armada').value;
       var tgl = document.getElementById('tanggal').value;
@@ -178,12 +177,12 @@
       var jemput = (document.getElementById('jemput').value || '').trim();
       var tujuan = (document.getElementById('tujuan').value || '').trim();
 
-      if (!nama || !rute || !layanan || !armada || !tgl || !jumlah) return;
+      if (!nama || !kotaAsal || !kotaTujuan || !layanan || !armada || !tgl || !jumlah) return;
 
       var lines = [
         'Halo *Putra Bungsu Trans*, saya ingin booking travel.',
         'Nama: ' + nama,
-        'Rute: ' + rute,
+        'Rute: ' + kotaAsal + ' → ' + kotaTujuan,
         'Layanan: ' + layanan,
         'Armada: ' + armada,
         'Tanggal: ' + tgl,
@@ -196,11 +195,118 @@
     });
   }
 
+  function initLightbox() {
+    var modal = document.getElementById('lightbox-modal');
+    var imgEl = document.getElementById('lightbox-img');
+    var titleEl = document.getElementById('lightbox-title');
+    if (!modal || !imgEl) return;
+
+    function closeLightbox() {
+      modal.classList.add('hidden');
+      document.body.classList.remove('modal-open');
+      imgEl.src = '';
+    }
+
+    document.addEventListener('click', function (e) {
+      var trigger = e.target.closest('.js-lihat-foto');
+      if (trigger) {
+        imgEl.src = trigger.getAttribute('data-img') || '';
+        imgEl.alt = trigger.getAttribute('data-nama') || 'Foto Armada';
+        if (titleEl) titleEl.textContent = trigger.getAttribute('data-nama') || '';
+        modal.classList.remove('hidden');
+        document.body.classList.add('modal-open');
+        return;
+      }
+      if (e.target.closest('[data-close-lightbox]') || e.target === modal) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+  }
+
+  var KOTA_LIST = [
+    'Pekalongan', 'Batang', 'Pemalang', 'Tegal', 'Kendal', 'Weleri', 'Semarang', 'Demak', 'Pati', 'Cirebon', 'Indramayu',
+    'Solo', 'Boyolali', 'Sragen', 'Klaten', 'Jogja', 'Ngawi', 'Madiun', 'Magetan', 'Ponorogo',
+    'Jakarta', 'Bekasi', 'Cikarang', 'Karawang', 'Depok', 'Bogor', 'Cibubur', 'Cibinong', 'Citeureup', 'Cileungsi', 'Ciawi',
+    'Tangerang', 'BSD', 'Poris', 'Karawaci', 'Cikupa', 'Balaraja', 'Bitung', 'Pasar Kemis', 'Bandara Soetta',
+    'Muara Baru', 'Muara Angke', 'Grogol', 'Kalideres',
+    'Lainnya (tulis di titik jemput/tujuan)'
+  ];
+
+  function setupCombobox(searchId, hiddenId, listId) {
+    var searchEl = document.getElementById(searchId);
+    var hiddenEl = document.getElementById(hiddenId);
+    var listEl = document.getElementById(listId);
+    if (!searchEl || !hiddenEl || !listEl) return;
+
+    function renderList(query) {
+      var q = (query || '').trim().toLowerCase();
+      var matches = KOTA_LIST.filter(function (k) {
+        return !q || k.toLowerCase().indexOf(q) !== -1;
+      });
+      if (!matches.length) {
+        listEl.innerHTML = '<div class="px-3 py-2 text-xs text-slate-500">Gunakan: "<strong>' + (query || '') + '</strong>"</div>';
+      } else {
+        listEl.innerHTML = matches.map(function (k) {
+          return '<button type="button" class="combobox-item" data-val="' + k + '"><span>' + k + '</span></button>';
+        }).join('');
+      }
+      listEl.classList.remove('hidden');
+    }
+
+    searchEl.addEventListener('focus', function () { renderList(searchEl.value); });
+    searchEl.addEventListener('input', function () {
+      hiddenEl.value = searchEl.value.trim();
+      renderList(searchEl.value);
+    });
+
+    listEl.addEventListener('click', function (e) {
+      var item = e.target.closest('.combobox-item');
+      if (!item) return;
+      var val = item.getAttribute('data-val') || '';
+      searchEl.value = val;
+      hiddenEl.value = val;
+      listEl.classList.add('hidden');
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('#' + listId) && e.target !== searchEl) {
+        listEl.classList.add('hidden');
+      }
+    });
+  }
+
+  function initComboboxes() {
+    setupCombobox('kota-asal-search', 'kota-asal', 'kota-asal-list');
+    setupCombobox('kota-tujuan-search', 'kota-tujuan', 'kota-tujuan-list');
+
+    var swapBtn = document.getElementById('swap-kota');
+    if (swapBtn) {
+      swapBtn.addEventListener('click', function () {
+        var s1 = document.getElementById('kota-asal-search');
+        var h1 = document.getElementById('kota-asal');
+        var s2 = document.getElementById('kota-tujuan-search');
+        var h2 = document.getElementById('kota-tujuan');
+        if (!s1 || !h1 || !s2 || !h2) return;
+        var tmpS = s1.value, tmpH = h1.value;
+        s1.value = s2.value; h1.value = h2.value;
+        s2.value = tmpS; h2.value = tmpH;
+      });
+    }
+  }
+
   function init() {
     renderCards('all');
     initTabs();
     initFaq();
     initForm();
+    initComboboxes();
+    initLightbox();
     var yr = document.getElementById('year');
     if (yr) yr.textContent = String(new Date().getFullYear());
   }
